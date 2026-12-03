@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/lpolpawd/Desktop/backend/Drogon-framework/myapp/build",
+  "command": "/usr/bin/c++  -isystem /usr/include/jsoncpp -std=gnu++17 -o CMakeFiles/myapp.dir/main.cc.o -c /home/lpolpawd/Desktop/backend/Drogon-framework/myapp/main.cc",
+  "file": "/home/lpolpawd/Desktop/backend/Drogon-framework/myapp/main.cc",
+  "output": "CMakeFiles/myapp.dir/main.cc.o"
+}
+]
